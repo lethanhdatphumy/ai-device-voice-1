@@ -1,0 +1,15 @@
+# Python 3.11
+# AI Edge Voice Pipeline
+
+# Audio
+sounddevice==0.4.6
+numpy==1.26.4
+
+# Audio processing
+scipy==1.13.0
+
+# Environment
+python-dotenv==1.0.1
+
+# Utility
+typing-extensions==4.11.0

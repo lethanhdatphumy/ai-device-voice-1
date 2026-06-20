@@ -1,0 +1,9 @@
+# Ignore virtual environment, compiled files, and other common artifacts
+__pycache__/
+*.pyc
+*.gguf
+*.onnx
+.DS_Store
+.env
+.venv/*
+.idea/*
